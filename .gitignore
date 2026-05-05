@@ -1,0 +1,37 @@
+# --- General / System ---
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+.npm
+.eslintcache
+
+# --- Server Environment / Secrets (CRITICAL) ---
+server/.env
+server/.env.local
+server/.env.development.local
+server/.env.test.local
+server/.env.production.local
+
+# --- Server Specific (Node/Express/Prisma) ---
+server/node_modules/
+server/dist/
+server/build/
+# If using SQLite locally, ignore the database file
+server/prisma/*.db
+server/prisma/*.db-journal
+
+# --- Client Specific (React/Vite) ---
+client/node_modules/
+client/dist/
+client/build/
+client/.vercel/
+client/.env.local
+client/.env.development.local
+client/.env
+
+# --- IDE / Editors ---
+.vscode/
+.idea/
+*.swp
+*.swo
